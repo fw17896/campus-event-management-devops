@@ -1,4 +1,4 @@
 # campus-event-management-devops
-Campus Event Management System - DevOps Assignment 2
+Campus Event Management System
 
 Webhook integration test for Assignment 3.
